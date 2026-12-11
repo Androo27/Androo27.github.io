@@ -27,9 +27,54 @@
 </div>
 </nav>
 
-<h1>Welcome to Andrews portfolio</h1>
-<img src="highwayman.jpg" class="img-fluid rounded" alt="him">
-<p>This is my portfolio.</p>
+<h1>DAW Photoshop</h1>
+<img src="waveformog.png" class="img-fluid rounded" alt="him">
+<p>For my final I decided to do a collage of photos for my music.<br>
+I took screenshots of my DAW in different ways capturing a behind scenes look<br>
+on the making of music.<br>
+Here are the first shots I got:
+</p>
+
+<img src="waveformog.png" class="img-fluid rounded" alt="him">
+<p> For this shot I enlarged the waveform for my master track<br>
+I did this because the master track is the final destination for each sound, sub group, and effects</p>
+<img src="tracksog.png" class="img-fluid rounded" alt="him">
+<p> For this shot I took a picture of the mixing window. I did this because this is where all <br>
+the audio levels for each track are decided a very important part to mixing.<br>
+It is also where you can assign sends for your effects, audio panning, individual effects, and more.</p>
+<img src="trackpageog.png" class="img-fluid rounded" alt="him">
+<p> The last photo I used was a picture of the track page this is where you organize the music.<br>
+The track page is very important because it's where you place the tracks so they come in on time<br>
+It also where eyou control a lot of the parameters for Automation which is essentially<br>
+a tool you use so that certain parameters of effects change on their own.</p>
+
+<p> I wanted more pictures than just the DAW photos so I imported the master .wav file into spear.<br>
+Spear is a program that allows you to see the frequency sprectrum of whatever audio you send in.<br>
+Here is what I got from my song</p>
+
+<img src="Spear.png" class="img-fluid rounded" alt="him"> 
+
+<p> Once I had all my photos it was time to glitch edit the photos.<br>
+I edited this photos using Audacity and uploaded the RAW data files of the photos and put effects on them<br>
+This is how they came out.</p>
+
+<img src="spear2.png" class="img-fluid rounded" alt="him">
+<p>Spear</p>
+<img src="spearedit.png" class="img-fluid rounded" alt="him">
+<p>spear</p>
+<img src="waveformedit.png" class="img-fluid rounded" alt="him">
+<p>Master Track</p>
+<img src="trackpageedit.png" class="img-fluid rounded" alt="him">
+<p>Track page</p>
+<img src="trackpageedit2.png" class="img-fluid rounded" alt="him">
+<p>Track page</p>
+<img src="tracklistedit.png" class="img-fluid rounded" alt="him">
+<p>Mixing window</p>
+
+<p> After each edit was made I opened photoshop and combined them all together creating the final product.</p>
+<img src="collage.png" class="img-fluid rounded" alt="him">
+
+
 
 </div>
 </body>
